@@ -1,0 +1,182 @@
+[
+    {
+        "cetagories": "Fruits",
+        "title": "Red Apple",
+        "rateing": 4.7,
+        "price": 2.49,
+        "old_price": 3.00,
+        "kgs": 1,
+        "web_image": "https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&w=500&h=500&q=80"
+    },
+    {
+        "cetagories": "Fruits",
+        "title": "Banana (Bunch)",
+        "rateing": 4.5,
+        "price": 1.29,
+        "old_price": 1.79,
+        "kgs": 1.2,
+        "web_image": "https://www.shutterstock.com/image-vector/banana-isolated-on-white-260nw-88101712.jpg"
+    },
+    {
+        "cetagories": "Vegetables",
+        "title": "Broccoli",
+        "rateing": 4.3,
+        "price": 1.99,
+        "old_price": 2.49,
+        "kgs": 0.5,
+        "web_image": "https://img.freepik.com/premium-photo/broccoli-fresh-blocks-cooking-isolated-white-background-square-image_253362-25734.jpg"
+    },
+    {
+        "cetagories": "Vegetables",
+        "title": "Carrots (1 kg)",
+        "rateing": 4.6,
+        "price": 0.99,
+        "old_price": 1.49,
+        "kgs": 1,
+        "web_image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=500&h=500&q=80"
+    },
+    {
+        "cetagories": "Dairy",
+        "title": "Whole Milk (1L)",
+        "rateing": 4.4,
+        "price": 1.19,
+        "old_price": 1.49,
+        "kgs": 1,
+        "web_image": "https://www.shutterstock.com/image-vector/banana-isolated-on-white-260nw-88101712.jpg"
+    },
+    {
+        "cetagories": "Bakery",
+        "title": "Sourdough Bread",
+        "rateing": 4.8,
+        "price": 3.50,
+        "old_price": 4.00,
+        "kgs": 0.7,
+        "web_image":"https://www.shutterstock.com/image-vector/banana-isolated-on-white-260nw-88101712.jpg"
+    },
+    {
+        "cetagories": "Meat",
+        "title": "Chicken Breast (Boneless)",
+        "rateing": 4.5,
+        "price": 6.99,
+        "old_price": 8.49,
+        "kgs": 1,
+        "web_image": "https://images.unsplash.com/photo-1604908177522-9b5b601b5f31?auto=format&fit=crop&w=500&h=500&q=80"
+    },
+    {
+        "cetagories": "Seafood",
+        "title": "Salmon Fillet",
+        "rateing": 4.7,
+        "price": 12.99,
+        "old_price": 15.99,
+        "kgs": 0.5,
+        "web_image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=500&h=500&q=80"
+    },
+    {
+        "cetagories": "Beverages",
+        "title": "Orange Juice (1L)",
+        "rateing": 4.2,
+        "price": 2.99,
+        "old_price": 3.49,
+        "kgs": 1,
+        "web_image":"https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=500&h=500&q=80"
+    },
+    {
+        "cetagories": "Snacks",
+        "title": "Potato Chips (150g)",
+        "rateing": 4.1,
+        "price": 1.49,
+        "old_price": 1.99,
+        "kgs": 0.15,
+        "web_image": "https://www.shutterstock.com/image-vector/banana-isolated-on-white-260nw-88101712.jpg"
+    },
+    {
+        "cetagories": "Frozen",
+        "title": "Mixed Vegetables (500g)",
+        "rateing": 4.0,
+        "price": 2.29,
+        "old_price": 2.79,
+        "kgs": 0.5,
+        "web_image": "https://www.shutterstock.com/image-vector/banana-isolated-on-white-260nw-88101712.jpg"
+    },
+    {
+        "cetagories": "Household",
+        "title": "Dishwashing Liquid",
+        "rateing": 4.3,
+        "price": 2.99,
+        "old_price": 3.49,
+        "kgs": 0.5,
+        "web_image": "https://img.freepik.com/premium-photo/broccoli-fresh-blocks-cooking-isolated-white-background-square-image_253362-25734.jpg"
+    },
+    {
+        "cetagories": "Personal Care",
+        "title": "Shampoo (400ml)",
+        "rateing": 4.4,
+        "price": 4.99,
+        "old_price": 5.99,
+        "kgs": 0.4,
+        "web_image": "https://img.freepik.com/premium-photo/broccoli-fresh-blocks-cooking-isolated-white-background-square-image_253362-25734.jpg"
+    },
+    {
+        "cetagories": "Grains",
+        "title": "Basmati Rice (5 kg)",
+        "rateing": 4.6,
+        "price": 18.99,
+        "old_price": 22.00,
+        "kgs": 5,
+        "web_image":"https://images.unsplash.com/photo-1478144592103-25e218a04891?auto=format&fit=crop&w=500&h=500&q=80"
+    },
+    {
+        "cetagories": "Spices",
+        "title": "Turmeric Powder (200g)",
+        "rateing": 4.5,
+        "price": 1.99,
+        "old_price": 2.49,
+        "kgs": 0.2,
+        "web_image": "https://images.unsplash.com/photo-1478144592103-25e218a04891?auto=format&fit=crop&w=500&h=500&q=80"
+    },
+    {
+        "cetagories": "Condiments",
+        "title": "Olive Oil (750ml)",
+        "rateing": 4.6,
+        "price": 9.99,
+        "old_price": 12.99,
+        "kgs": 0.75,
+        "web_image": "https://images.unsplash.com/photo-1511690743698-d9d85f2fbf38?auto=format&fit=crop&w=500&h=500&q=80"
+    },
+    {
+        "cetagories": "Bakery",
+        "title": "Blueberry Muffin (Pack 4)",
+        "rateing": 4.4,
+        "price": 3.99,
+        "old_price": 4.99,
+        "kgs": 0.4,
+        "web_image": "https://images.unsplash.com/photo-1478144592103-25e218a04891?auto=format&fit=crop&w=500&h=500&q=80"
+    },
+    {
+        "cetagories": "Beverages",
+        "title": "Sparkling Water",
+        "rateing": 4.2,
+        "price": 4.49,
+        "old_price": 5.49,
+        "kgs": 3,
+        "web_image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=500&h=500&q=80"
+    },
+    {
+        "cetagories": "Snacks",
+        "title": "Mixed Nuts (200g)",
+        "rateing": 4.6,
+        "price": 5.49,
+        "old_price": 6.49,
+        "kgs": 0.2,
+        "web_image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=500&h=500&q=80"
+    },
+    {
+        "cetagories": "Dairy",
+        "title": "Greek Yogurt (500g)",
+        "rateing": 4.5,
+        "price": 3.29,
+        "old_price": 3.99,
+        "kgs": 0.5,
+        "web_image":"https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=500&h=500&q=80"
+    }
+]
