@@ -5,7 +5,7 @@ import Product from '../Product/Product'
 
 const Home = () => {
 
-  const [selectedProduct, setSelectedProduct] = useState("")
+  const [selectedProduct, setSelectedProduct] = useState([])
 
   return (
     <div>
@@ -13,7 +13,7 @@ const Home = () => {
 
         <div className='grid grid-cols-12 px-25'>
             <div className='col-span-3'>
-                <Cetagory setSelectedProduct={setSelectedProduct} />
+                <Cetagory setSelectedProduct={setSelectedProduct} selectedProduct={selectedProduct} />
             </div>
 
             <div className='col-span-9 '>

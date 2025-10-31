@@ -12,11 +12,11 @@ const Product = ({selectedProduct}) => {
     },[])
 
 
-    const filteredProduct = !selectedProduct || selectedProduct === ""? product : product.filter((item)=> item.cetagories === selectedProduct)
+    const filteredProduct = selectedProduct.length === 0 ? product : product.filter((item)=> selectedProduct.includes(item.cetagories))
 
 
   return (
-    <div className='flex flex-wrap gap-3 items-center px-10'>
+    <div className='flex flex-wrap gap-2 items-center px-8'>
         {
         filteredProduct.map((item, index)=>{
             return <div key={index}>
